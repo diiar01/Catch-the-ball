@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎮 Catch the ball</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 🏠 Басты бет -->
+  <div id="startScreen">
+    <h1>🎯</h1>
+    <p>Допты түсірмей ұстап тұр! ⬅ ➡ арқылы қозғал.</p>
+    <button id="startBtn">Ойынды бастау</button>
+  </div>
+
+  <!-- 🎮 Ойын экраны -->
+  <div id="gameScreen" style="display: none;">
+    <p id="score">Ұпай: 0</p>
+    <canvas id="gameCanvas"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
